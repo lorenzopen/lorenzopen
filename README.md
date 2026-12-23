@@ -6,7 +6,7 @@
 
 ### About
 
-MSc Robotics Engineering graduate (`110/110`, University of Genoa) and 6-month Master's thesis researcher at **Nanyang Technological University (NTU), Singapore**.
+Robotics Engineer (MSc, University of Genoa) and 6-month Master's thesis researcher at **Nanyang Technological University (NTU), Singapore**.
 
 My work focuses on robust dual-arm manipulation under uncertainty—combining SOCP grasp-force optimisation, Haption Virtuose 6D haptic teleoperation, PyBullet physics simulation, TP-GMM / DMP learning from demonstration, and 1 kHz Cartesian impedance and force control on dual 7-DoF Kinova Gen3 manipulators. Open to relocation.
 
