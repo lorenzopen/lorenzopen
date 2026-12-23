@@ -20,6 +20,8 @@ My work focuses on robust dual-arm manipulation under uncertainty—combining SO
 | [ros2-symbolic-planning-aruco-robot](https://github.com/lorenzopen/ros2-symbolic-planning-aruco-robot) | PDDL symbolic planning with PlanSys2, Nav2 & AMCL for autonomous ArUco exploration | ROS 2 Jazzy, C++, Gazebo |
 | [ros2-autonomous-aruco-detection](https://github.com/lorenzopen/ros2-autonomous-aruco-detection) | Autonomous 360° ArUco detection & visual centering in Gazebo and physical ROSbot | ROS 2, Python, OpenCV |
 | [ai-robotics-pddl-warehouse](https://github.com/lorenzopen/ai-robotics-pddl-warehouse) | Temporal PDDL 2.1 multi-robot warehouse planning with cooperative heavy-crate transport | PDDL 2.1, Automated Planning |
+| [computer-vision-matlab](https://github.com/lorenzopen/computer-vision-matlab) | Filtering/FFT, NCC & Harris corners, 8-point/RANSAC epipolar geometry, Lucas-Kanade optical flow | MATLAB, Computer Vision |
+| [robotic-hand-mechanical-design](https://github.com/lorenzopen/robotic-hand-mechanical-design) | Mechanical design & CAD assembly of an actuated robotic hand (servo & pneumatic redesign) | Creo Parametric 9.0, CAD |
 | [chess_lorenzopenna_final](https://github.com/lorenzopen/chess_lorenzopenna_final) | 3D Chess game built from scratch with custom GameMode, board logic, and polymorphic piece classes | C++, Unreal Engine 5 |
 
 ---
